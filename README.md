@@ -36,4 +36,4 @@ Users can view query results in structured tables and visual charts, understand 
 ### Project Objective
 The objective of DBQuery AI is to make database interaction more accessible by bridging the gap between natural language and SQL. It demonstrates how Generative AI can be integrated with backend systems and relational databases to build intelligent, practical applications.
 
-**DBQuery AI — Making Database Queries Simple with Generative AI**
+**DBQuery AI — Making Database Queries Simple with Generative AI.**
